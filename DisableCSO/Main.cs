@@ -1,13 +1,8 @@
 ﻿using DisableCSO.Utility;
-using HarmonyLib;
-using Kingmaker;
-using Kingmaker.Blueprints;
-using Kingmaker.View;
 using System.Reflection;
 using UnityModManagerNet;
 using UnityEngine;
 using DisableCSO.CSO;
-using UnityEngine.UIElements;
 
 namespace DisableCSO
 {
