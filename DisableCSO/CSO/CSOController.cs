@@ -30,9 +30,6 @@ namespace DisableCSO.CSO
         public static void SetCSO()
         {
             var contmode = Game.Instance.m_ControllerMode;
-            Main.Logger.Log($"Controller mode = {contmode}");
-            //var common = (CommonPCView) Game.Instance.RootUiContext.m_CommonView;
-            //var console = (CommonConsoleView) Game.Instance.RootUiContext.m_CommonView;
 
             if (contmode == Game.ControllerModeType.Mouse)
             {
